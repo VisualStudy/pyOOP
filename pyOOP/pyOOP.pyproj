@@ -4,7 +4,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>f66d5ca4-44a2-44fb-85f4-4119070cf40e</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>uni_nfc.py</StartupFile>
+    <StartupFile>kirill.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
@@ -27,6 +27,7 @@
     <Compile Include="inheritance\vehicle.py" />
     <Compile Include="inheritance\vehicle_super.py" />
     <Compile Include="inheritance\vehicle_super_non_super.py" />
+    <Compile Include="kirill.py" />
     <Compile Include="list_like.py" />
     <Compile Include="main_fibo_module.py" />
     <Compile Include="module_package_inheritance_data_structure_oop\class_inherit.py" />
