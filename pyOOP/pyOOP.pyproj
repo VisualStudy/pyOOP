@@ -4,7 +4,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>f66d5ca4-44a2-44fb-85f4-4119070cf40e</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>unicode_nfd.py</StartupFile>
+    <StartupFile>uni_nfc.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
@@ -88,6 +88,7 @@
     <Compile Include="two_dimension_list.py" />
     <Compile Include="myuni.py" />
     <Compile Include="unicode_nfd.py" />
+    <Compile Include="uni_nfc.py" />
     <Compile Include="variable.py" />
   </ItemGroup>
   <ItemGroup>
