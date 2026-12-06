@@ -6,7 +6,12 @@
 # print(ud.normalize("NFC", a) ==
 #       ud.normalize("NFC", b))
 
-print("apple".isascii())
-print("аpple".isascii())
-print("한".isascii())
-print("".isascii())
+print("진짜 apple:", "apple".isascii())
+print("키릴 apple:", "аpple".isascii())
+print("한글:", "한".isascii())
+print("빈 문자열:", "".isascii())
+
+print("student01".isalnum())
+print("student_01".isalnum())
+print("한글１２".isalnum())
+print("".isalnum())
