@@ -4,7 +4,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>f66d5ca4-44a2-44fb-85f4-4119070cf40e</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>kirill.py</StartupFile>
+    <StartupFile>nfc_isnt.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
@@ -36,6 +36,7 @@
     <Compile Include="module_package_inheritance_data_structure_oop\main_module_fibo_wildcard.py" />
     <Compile Include="module_package_inheritance_data_structure_oop\module_fibo.py" />
     <Compile Include="module_package_inheritance_data_structure_oop\string_dot.py" />
+    <Compile Include="nfc_isnt.py" />
     <Compile Include="normal.py" />
     <Compile Include="praxis_matplotlib\baisc_graph.py" />
     <Compile Include="pygame\aden_fight\aden_precision_game\aden_precision_game\main.py" />
