@@ -4,7 +4,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>f66d5ca4-44a2-44fb-85f4-4119070cf40e</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>normal.py</StartupFile>
+    <StartupFile>myuni.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
@@ -86,6 +86,7 @@
     <Compile Include="tk_gui.py" />
     <Compile Include="tuple.py" />
     <Compile Include="two_dimension_list.py" />
+    <Compile Include="myuni.py" />
     <Compile Include="variable.py" />
   </ItemGroup>
   <ItemGroup>
